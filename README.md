@@ -2,11 +2,11 @@
 
 **MSc Economic Sciences · Indian Institute of Technology Kanpur**
 
-I work at the intersection of economic sociology, welfare economics, and development economics, with a focus on access and exclusion — who reaches public provisioning and emerging financial infrastructure, and who is missed by the data used to measure them. My work pairs computational and econometric analysis with primary field research in tribal and rural contexts.
+I work at the intersection of economic sociology, welfare economics, and development economics, with a focus on access and exclusion: who reaches public provisioning and emerging financial infrastructure, and who is missed by the data used to measure them. My work pairs computational and econometric analysis with primary field research in tribal and rural contexts.
 
 ### Currently
 
-Writing my master's thesis on the intellectual structure of platform-economy and fintech research in Asian and Global South contexts — building the bibliometric pipeline from scratch in Python.
+Writing my master's thesis on the intellectual structure of platform-economy and fintech research in Asian and Global South contexts, building the bibliometric pipeline from scratch in Python.
 
 ### Research interests
 
