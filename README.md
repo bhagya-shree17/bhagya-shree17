@@ -19,9 +19,9 @@ Writing my master's thesis on the intellectual structure of platform-economy and
 
 ### Featured work
 
-- **[Aid, China, and Growth — Replication](#)** — Panel econometrics in Python; Swamy-Arora random-effects GLS and cluster-robust estimators built from scratch, with instrument-strength diagnostics.
-- **[Value Function Iteration](#)** — A from-scratch VFI solver for the one-sector growth model under partial depreciation.
-- **[Stock Prediction with LSTMs](#)** — LSTM vs. linear regression for closing-price prediction in TensorFlow.
+- **[Aid, China, and Growth — Replication](https://github.com/bhagya-shree17/aid-china-growth-replication)** — Panel econometrics in Python; Swamy-Arora random-effects GLS and cluster-robust estimators built from scratch, with instrument-strength diagnostics.
+- **[Value Function Iteration](https://github.com/bhagya-shree17/vfi-growth-model)** — A from-scratch VFI solver for the one-sector growth model under partial depreciation.
+- **[Stock Prediction with LSTMs](https://github.com/bhagya-shree17/stock-prediction-ml)** — LSTM vs. linear regression for closing-price prediction in TensorFlow.
 
 ### Toolkit
 
@@ -30,7 +30,7 @@ Python (NumPy · SciPy · Pandas · Matplotlib) · TensorFlow / Keras · LaTeX �
 ### Elsewhere
 
 - Email — bhagyashree25@iitk.ac.in
-- LinkedIn — (https://www.linkedin.com/in/bhagyashree-r-5034681b2/)
+- LinkedIn — [link](https://www.linkedin.com/in/bhagyashree-r-5034681b2/)
 
 <!--
 Setup: create a repository named exactly "bhagya-shree17", add this as README.md,
