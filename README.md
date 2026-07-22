@@ -1,8 +1,8 @@
 ## Bhagyashree
 
-**MSc Economic Sciences · Indian Institute of Technology, Kanpur**
+**MSc Economic Sciences · Indian Institute of Technology, Kanpur (2025-2027)** 
 
-**B.A (Hons.) Economics · Lady Shri Ram College for Women**
+**B.A (Hons.) Economics · Lady Shri Ram College for Women (2018-2021)**
 
 I work at the intersection of economic sociology, welfare economics, and development economics, with a focus on access and exclusion: who reaches public provisioning and emerging financial infrastructure, and who is missed by the data used to measure them. My work pairs computational and econometric analysis with primary field research in tribal and rural contexts.
 
