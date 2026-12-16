@@ -8,7 +8,7 @@ I work in development and public economics, especially health and education. I a
 ### Currently
 
 - **M.Sc. thesis: *Who Gets Counted?*** Studying which research, especially from the Global South, is missed when literature reviews rely on indexed databases (Scopus, Web of Science, JSTOR) rather than Google Scholar. Bibliometric analysis in R (`bibliometrix`) and VOSviewer.
-- **Sahpathi Programme.** Volunteer and team lead in Jharkhand's tribal residential schools; now coordinating *Sahpathi Patrika*, a print magazine of writing and artwork by children in these schools.
+- **Sahpathi Programme.** Field Researcher in Jharkhand's tribal residential schools; now coordinating *Sahpathi Patrika*, a print magazine of writing and artwork by children in these schools.
 
 ### Featured work
 
