@@ -12,7 +12,7 @@ I work in development and public economics, especially health and education. I a
 
 ### Featured work
 
-- **[Difference in Deliveries: Telangana's KCR Kit](https://github.com/bhagya-shree17/kcr-kit-did)**: built a district-month panel from raw HMIS reports and evaluated a maternity cash transfer with difference-in-differences, randomisation inference and synthetic DiD (Python and R). Joint with Arsh Aryan and Sanghamitra Tomar.
+- **[Difference in Deliveries: Telangana's KCR Kit](https://github.com/bhagya-shree17/kcr-kit-did)**: built a district-month panel from raw HMIS reports and evaluated a maternity cash transfer with difference-in-differences, randomisation inference and synthetic DiD (Python and R). 
 - **[Aid, China, and Growth: a replication](https://github.com/bhagya-shree17/aid-china-growth-replication)**: replicated Dreher et al. (2021, *AEJ: Applied Economics*) in Python, with OLS, 2SLS, random-effects GLS and cluster-robust standard errors coded from scratch.
 - **[Econometric estimation in MATLAB](https://github.com/bhagya-shree17/econometrics-matlab-assignments)**: maximum likelihood estimators (probit, logit, ordered probit, Poisson, Tobit, Heckman) coded with Newton–Raphson and BHHH.
 - **[Value function iteration](https://github.com/bhagya-shree17/vfi-growth-model)**: Python solver for a one-sector growth model with no closed-form solution.
