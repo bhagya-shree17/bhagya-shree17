@@ -8,8 +8,7 @@ I work in development and public economics, especially health and education. I a
 ### Currently
 
 - **M.Sc. thesis: *Who Gets Counted?*** Studying which research, especially from the Global South, is missed when literature reviews rely on indexed databases (Scopus, Web of Science, JSTOR) rather than Google Scholar. Bibliometric analysis in R (`bibliometrix`) and VOSviewer.
-- **Sahpathi Programme.** Field Researcher in Jharkhand's tribal residential schools; now coordinating *Sahpathi Patrika*, a print magazine of writing and artwork by children in these schools.
-
+- **Sahpathi Programme.** Field Researcher in Jharkhand's tribal residential schools.
 ### Featured work
 
 - **[Difference in Deliveries: Telangana's KCR Kit](https://github.com/bhagya-shree17/kcr-kit-did)**: built a district-month panel from raw HMIS reports and evaluated a maternity cash transfer with difference-in-differences, randomisation inference and synthetic DiD (Python and R). 
